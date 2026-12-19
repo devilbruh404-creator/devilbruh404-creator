@@ -6,7 +6,7 @@
 
 👯 I’m looking to collaborate on: SRMIST technical domain projects and competitive programming teams for upcoming hackathons.
 
-🤝 I’m looking for help with: Mastering advanced Data Structures and Algorithms, and refining my AutoCAD projection techniques.
+🤝 I’m looking for help with: Mastering advanced Data Structures and Algorithms.
 
 🌱 I’m currently learning: Java Core fundamentals and standard Git branching strategies.
 
