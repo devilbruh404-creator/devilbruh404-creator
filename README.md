@@ -1,5 +1,18 @@
+# 👋 Hi, I'm Abhijeet Mandal (@devilbruh404-creator) 🎓
+
 # 💫 About Me:
-🔭 Writing code, creating problems, then calling it debugging.<br>👯 I’m looking to collaborate on: SRMIST technical domain projects and competitive programming teams for upcoming hackathons.<br>🤝 I’m looking for help with: Mastering advanced Data Structures and Algorithms, and refining my AutoCAD projection techniques.<br>🌱 I’m currently learning: Java Core fundamentals and standard Git branching strategies.<br>💬 Ask me about: Java operator precedence, Git branching strategies (feature/dev workflow), or integrating Supabase with Node.js<br>⚡Fun fact: I use an EvoFox Blaze mouse with custom RGB palettes to keep my energy high during late-night lab assignments.<br>
+
+🔭 Writing code, creating problems, then calling it debugging.
+
+👯 I’m looking to collaborate on: SRMIST technical domain projects and competitive programming teams for upcoming hackathons.
+
+🤝 I’m looking for help with: Mastering advanced Data Structures and Algorithms, and refining my AutoCAD projection techniques.
+
+🌱 I’m currently learning: Java Core fundamentals and standard Git branching strategies.
+
+💬 Ask me about: Java operator precedence, Git branching strategies (feature/dev workflow), or integrating Supabase with Node.js.
+
+⚡ Fun fact: I use an EvoFox Blaze mouse with custom RGB palettes to keep my energy high during late-night lab assignments.
 
 
 ## 🌐 Socials:
